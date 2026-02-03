@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.lib.ncsu.edu/" aria-label="nc state university libraries logo"><img src="assets/slides/lib_logo_whiteBG.svg" width="400" alt="NC State University Libraries Logo" /></a>
+<a href="https://www.lib.ncsu.edu/" aria-label="nc state university libraries logo"><img src="assets/lib_logo_whiteBG.svg" width="400" alt="NC State University Libraries Logo" /></a>
 
 <h2>NC State University Libraries R Workshops</h2>
 
@@ -17,7 +17,7 @@
 
 ### Running in Google Colab
 
-#### Exploratory Data Analysis with R [UPDATE]<a href="https://colab.research.google.com/github/NCSU-Libraries/intro-to-prog-R/blob/main/Colab Materials/Fundamentals.ipynb"><img alt="Open in Colab — Basic Syntax and Operators" src="https://colab.research.google.com/assets/colab-badge.svg"></a></p>
+#### Exploratory Data Analysis with R [UPDATE]<a href="https://colab.research.google.com/github/NCSU-Libraries/eda-with-R/blob/main/EDA_Answers.ipynb"><img alt="Open in Colab — Basic Syntax and Operators" src="https://colab.research.google.com/assets/colab-badge.svg"></a></p>
 
 
 These materials are used in NC State University Libraries' Data Science Services workshops covering practical data skills (Python, R, visualization, and analysis).
