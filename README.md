@@ -35,7 +35,7 @@ These materials are used in NC State University Libraries' Data Science Services
 ## 🧩 Solutions
 
 - Exploratory Data Analysis - Solutions
-  [UPDATE]<a href="https://colab.research.google.com/github/NCSU-Libraries/intro-to-prog-R/blob/main/Colab Materials/Fundamentals_Answers.ipynb"><img alt="Open in Colab — Solutions: Basic Syntax and Operators" src="https://colab.research.google.com/assets/colab-badge.svg"></a>
+  <a href="https://colab.research.google.com/github/NCSU-Libraries/eda-with-R/blob/main/EDA_Answers.ipynb"><img alt="Open in Colab — Solutions: Basic Syntax and Operators" src="https://colab.research.google.com/assets/colab-badge.svg"></a>
 
 
 ## 💻 Use on Google Colab
@@ -46,7 +46,7 @@ This folder contains Python/Jupyter notebooks with R code chunks. You can run th
 
 1. Click a badge above to open directly in Colab.
 
-Alternatively, in Colab: File → Open Notebook → GitHub tab → paste the repo URL [UPDATE]`https://github.com/NCSU-Libraries/intro-to-prog-r` and select the notebooks in the repository root.
+Alternatively, in Colab: File → Open Notebook → GitHub tab → paste the repo URL `https://github.com/NCSU-Libraries/eda-with-r` and select the notebooks in the repository root.
 
 
 ### 💾 Save outputs to Google Drive (optional)
